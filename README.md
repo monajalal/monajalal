@@ -40,11 +40,13 @@ Previously at TMHNA, I focused on 3D computer vision using deep learning and syn
 
 ## 📢 Recent News
 
-- **11/29/2026:** My first patent application as a lead inventor was published: [Mast-mounted Enhanced Visibility System](https://patents.justia.com/patent/20260365108).
+- **11/19/2026:** My first patent application as a lead inventor was published: [Mast-mounted Enhanced Visibility System](https://patents.justia.com/patent/20260365108).
 
   **Inventors:** Mona Jalal, Joshua G. Linnemann, Maitry Harshel Naik, Victor Matthew Penrod, Anthony Brian Simpson, Maria Sabbagh, Viet Truong Giang Nguyen, Thomas Louis Stemnock.
 
 - **10/12/2026:** I was selected by Stephen Lipka as a University Research Program (URP) committee member. My responsibilities include inviting research professors to submit concept papers and research proposals, reviewing submissions, and meeting with professors to address their questions.
+
+- **8/18/2026** — Selected by Prof. Yannis Paschalidis, Director of the Hariri Institute for Computing at Boston University, to lead the **Data Science Mentoring Circle**, an interdisciplinary initiative connecting graduate students with accomplished data science professionals through mentorship, career development, and academic–industry engagement.
 
 - **01/21/2026:** I was selected as the University Research Program (URP) liaison for **Streaming Dynamic Multi-Sensor Reconstruction for Teleoperation**, serving as an industry mentor to PhD student Umangi Jain, working with Principal Investigator Professor Igor Gilitschenski at the University of Toronto.
 
