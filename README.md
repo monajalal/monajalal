@@ -218,6 +218,22 @@ My multidisciplinary research background continues to inform my work across comp
 
 ---
 
+## 🎓 Education
+
+- **Boston University** — M.S. in Computer Science, Computer Vision
+- **University of Wisconsin–Madison** — M.S. in Computer Sciences
+- **University of Wisconsin–Madison** — M.S. in Electrical Engineering 
+- **Sharif University of Technology** — M.S. in Computer Engineering, specialization of Computer Architecture
+- **National University of Iran** — B.S. in Computer Engineering, specialization of Computer Hardware
+
+### Doctoral Research Experience
+
+PhD Candidate in Computer Science, specializing in Computer Vision
+(2017–2022), Boston University.
+
+Research advisors: Professors Margrit Betke and Vijaya Kolachalama.
+
+
 ## 🛠️ Technical Expertise
 
 ### Programming & Deep Learning
@@ -319,6 +335,46 @@ I welcome conversations about computer vision research, industrial AI, academic 
 
 - **Email:** [jalal@bu.edu](mailto:jalal@bu.edu)
 - **GitHub:** [@monajalal](https://github.com/monajalal)
+
+## 📄 Selected Publications
+
+My research publications span computer vision, deep learning,
+synthetic data, geometric reasoning, multimodal learning,
+and computational visual analysis.
+
+| Year | Publication | Venue |
+|------|-------------|-------|
+| 2025 | [WiCV at CVPR 2025: The Women in Computer Vision Workshop](https://arxiv.org/abs/2511.08748) | arXiv |
+| 2021 | [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data](https://dblp.org/rec/conf/emnlp/BhatiaAPGJSTHSB21) | EMNLP |
+| 2020 | [Visual Complexity Analysis Using Deep Intermediate-Layer Features](https://dblp.org/rec/journals/cviu/SaraeeJB20) | CVIU |
+| 2019 | [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition with Distractors](https://arxiv.org/abs/2008.05955) | CVPR Workshops |
+| 2017 | [Online Graph Completion: Multivariate Signal Recovery in Computer Vision](https://dblp.org/rec/conf/cvpr/KimJHJS17) | CVPR |
+
+For my complete publication record:
+
+- [Google Scholar](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
+- [DBLP](https://dblp.org/pid/166/8377.html)
+- [ORCID](https://orcid.org/0000-0001-9904-9354)
+- [Personal Publications Page](https://monajalal.github.io/publications.html)
+
+## 💬 Technical Community Contributions
+
+I actively contribute to the technical community through open-source
+software, knowledge sharing, technical discussions, and mentorship.
+
+[![Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/2414957?style=flat&logo=stackoverflow&logoColor=white&label=Stack%20Overflow%20Reputation)](https://stackoverflow.com/users/2414957/mona-jalal)
+
+
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9904-9354)
+[![DBLP](https://img.shields.io/badge/DBLP-004F9F?style=flat&logo=dblp&logoColor=white)](https://dblp.org/pid/166/8377.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mona-jalal/)
+[![Website](https://img.shields.io/badge/Personal_Website-8A2BE2?style=flat&logo=googlechrome&logoColor=white)](https://monajalal.github.io/)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/2414957/mona-jalal)
+[![alphaXiv](https://img.shields.io/badge/alphaXiv-Research-black?style=flat)](https://www.alphaxiv.org/@mona-jalal)
+
+
+
 
 ---
 
