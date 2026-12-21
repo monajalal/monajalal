@@ -15,7 +15,11 @@
 
 
 News:
-11/29/2026: My first patent where I am a lead inventor got published: [Mast-mounted Enhanced Visibility System](https://patents.justia.com/patent/20260365108), Inventors: Mona Jalal, Joshua G. Linnemann, Maitry Harshel Naik, Victor Matthew Penrod, Anthony Brian Simpson, Maria Sabbagh, Viet Truong Giang Nguyen, Thomas Louis Stemnock.
+- 11/29/2026: My first patent where I am a lead inventor got published: [Mast-mounted Enhanced Visibility System](https://patents.justia.com/patent/20260365108), Inventors: Mona Jalal, Joshua G. Linnemann, Maitry Harshel Naik, Victor Matthew Penrod, Anthony Brian Simpson, Maria Sabbagh, Viet Truong Giang Nguyen, Thomas Louis Stemnock.
+- 10/12/2026: I was selected as University Research Program (URP) committee member by Stephen Lipka to invited research professors to submit concept papers and proposals and also to review them along with meeting with professors for any questions they may have.
+- 1/21/2026: I was selected as the University Research Program (URP) liasion for Streaming Dynamic Multi-Sensor Reconstruction for Teleoperation as an industry mentor for PhD student Umangi Jain working with PI, Professor  Igor Gilitschenski of University of Toronto.
+- I have served for Winter Advances in Computer Vision as an Area Chair (metareviewer) reviewing other reviewers' review and having joint meetings with my paired ACs to make decisions about papers since 2024.
+
 
 <!---
 monajalal/monajalal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
