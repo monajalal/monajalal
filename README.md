@@ -1,23 +1,33 @@
 # Hi, I'm Mona Jalal 👋
 
-![](https://komarev.com/ghpvc/?username=monajalal&color=blueviolet)
-
 **Senior Computer Vision Research Engineer | 3D/4D Computer Vision | Industrial AI | Research & Innovation**
 
+![](https://komarev.com/ghpvc/?username=monajalal&color=blueviolet)
+
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9904-9354)
+[![DBLP](https://img.shields.io/badge/DBLP-004F9F?style=flat&logo=dblp&logoColor=white)](https://dblp.org/pid/166/8377.html)
 [![GitHub](https://img.shields.io/badge/GitHub-monajalal-181717?style=flat&logo=github)](https://github.com/monajalal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mona-jalal/)
+[![Website](https://img.shields.io/badge/Personal_Website-8A2BE2?style=flat&logo=googlechrome&logoColor=white)](https://monajalal.github.io/)
+[![Stack Overflow](https://img.shields.io/stackexchange/stackoverflow/r/2414957?style=flat&logo=stackoverflow&logoColor=white&label=Stack%20Overflow)](https://stackoverflow.com/users/2414957/mona-jalal)
 [![Email](https://img.shields.io/badge/Email-jalal%40bu.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jalal@bu.edu)
-![Research](https://img.shields.io/badge/Research-3D%20%26%204D%20Computer%20Vision-blueviolet)
-![Industrial AI](https://img.shields.io/badge/Industrial-AI-blue)
+
+---
 
 ## 👩‍🔬 About Me
 
-I am a proud first-generation college student and a Senior Computer Vision Research Engineer at Toyota Material Handling North America (TMHNA), headquartered in Columbus, Indiana.
+I am a proud first-generation college graduate and a Senior Computer Vision Research Engineer at Toyota Material Handling North America (TMHNA), headquartered in Columbus, Indiana.
 
-My research lies at the intersection of computer vision, deep learning, robotics perception, computer graphics, and natural language understanding, with an emphasis on translating advances in computer vision into real-world industrial applications.
+My research lies at the intersection of **3D/4D computer vision, deep learning, robotics perception, computer graphics, and natural language understanding**, with an emphasis on translating advances in computer vision into real-world industrial applications.
 
-My current research focuses on 3D/4D scene reconstruction, Gaussian Splatting, SLAM, dynamic digital twins, and multi-sensor perception for industrial environments.
+My current research focuses on 3D and 4D scene reconstruction, Gaussian Splatting, SLAM, dynamic digital twins, and multi-sensor perception for industrial environments.
 
-My technical experience spans the end-to-end AI lifecycle, including research ideation, intellectual property development, real and synthetic dataset engineering, model development, experimental benchmarking, distributed GPU training, MLOps, and hardware-accelerated edge AI deployment.
+My expertise spans the end-to-end AI research and engineering lifecycle:
+
+**Research Ideation → Dataset Engineering → Model Development → Experimental Validation → MLOps → Edge AI Deployment**
+
+I am particularly interested in research-driven innovation, intellectual property development, academic–industry collaboration, open-source technologies, and mentoring the next generation of computer vision researchers.
 
 Previously at TMHNA, I focused on 3D computer vision using deep learning and synthetic data generated with NVIDIA Omniverse Isaac Sim for:
 
@@ -44,48 +54,15 @@ Previously at TMHNA, I focused on 3D computer vision using deep learning and syn
 
 ## 🔬 Research Interests
 
-### 3D & 4D Computer Vision
-
-- 3D and 4D Gaussian Splatting (3DGS/4DGS)
-- Static and dynamic 3D scene reconstruction
-- Simultaneous Localization and Mapping (SLAM)
-- Structure from Motion (SfM)
-- Visual odometry
-- Multi-view geometry
-- Dense and sparse reconstruction
-- 6D object pose estimation
-- RGB-D and stereo perception
-
-### Robotics & Industrial AI
-
-- Industrial robotics perception
-- Spatial intelligence and scene understanding
-- Object detection and instance segmentation
-- Multi-sensor perception
-- Human-object interaction
-- Dynamic digital twins
-- Teleoperation
-- Intelligent material-handling systems
-
-### Synthetic Data & Generative AI
-
-- Synthetic dataset generation
-- NVIDIA Omniverse and Isaac Sim
-- Simulation-to-real domain adaptation
-- Generative AI for computer vision
-- Vision foundation models
-- Vision-language models
-- Foundation-model-assisted annotation
-- Dataset ontology development and curation
-
-### Scalable AI & Edge Intelligence
-
-- Hardware-accelerated computer vision
-- NVIDIA Jetson and TensorRT
-- Distributed deep learning
-- MLOps and reproducible ML experimentation
-- Cloud-based GPU training
-- Research-to-deployment workflows
+| Research Area | Topics |
+|---|---|
+| **3D & 4D Computer Vision** | Gaussian Splatting, static and dynamic scene reconstruction, SLAM, SfM, visual odometry, multi-view geometry, 6D pose estimation |
+| **Robotics & Industrial Perception** | RGB-D perception, stereo vision, spatial intelligence, object detection, instance segmentation, multi-sensor perception |
+| **Synthetic Data & Simulation** | NVIDIA Isaac Sim, Omniverse, domain randomization, sim-to-real adaptation, synthetic dataset generation |
+| **Generative AI & Foundation Models** | Vision-language models, open-vocabulary perception, generative AI, zero-shot and few-shot learning |
+| **Digital Twins & Teleoperation** | Dynamic scene representation, multi-camera reconstruction, industrial digital twins |
+| **Dataset Engineering** | Dataset ontology development, annotation automation, data curation, dataset quality and reproducible evaluation |
+| **Edge AI & MLOps** | TensorRT, NVIDIA Jetson, distributed GPU training, Azure ML, Azure DevOps, reproducible ML pipelines |
 
 ---
 
@@ -97,7 +74,7 @@ Previously at TMHNA, I focused on 3D computer vision using deep learning and syn
 
 I initiated a new research direction on 4DGS-SLAM, focusing on dynamic industrial environments, teleoperation, and dynamic digital twins.
 
-My research interests in this area include:
+Research interests include:
 
 - Dynamic scene representation
 - Spatiotemporal reconstruction
@@ -110,27 +87,32 @@ My research interests in this area include:
 
 **FY 2025–2026**
 
-I focused on comparative evaluation of 3D Gaussian Splatting, sparse Structure from Motion, and visual odometry tools for industrial 3D scene reconstruction from multi-camera captures.
+Comparative evaluation of 3D Gaussian Splatting, sparse Structure from Motion, and visual odometry tools for industrial 3D scene reconstruction from multi-camera captures.
 
-### Industrial 6D Pose Estimation
+### Industrial 6D Object Pose Estimation
 
 Research and development of deep learning and synthetic-data-driven approaches for 6D pose estimation of industrial pallets, leveraging simulation, geometric reasoning, and computer vision.
 
-### Synthetic Data and Dataset Engineering
+### Synthetic Data and Sim-to-Real Generalization
 
 Research interests and experience in:
 
-- Real and synthetic computer vision datasets
 - Simulation-driven dataset generation
+- Real and synthetic computer vision datasets
+- Domain randomization and domain adaptation
+- Label- and geometry-preserving sim-to-real translation
+- Foundation-model-assisted annotation
 - Cross-dataset ontology harmonization
-- Automated and human-reviewed annotation workflows
 - Dataset quality assessment
-- Sim-to-real generalization
-- Reproducible model evaluation
+- Learning with limited labeled data
 
-### Edge AI and ML Infrastructure
+### Industrial Perception and Spatial Intelligence
 
-Development and integration of computer vision workflows spanning GPU-accelerated inference, edge AI platforms, distributed model training, cloud infrastructure, and reproducible ML pipelines.
+Research interests in RGB-D and multi-sensor perception, object detection, instance segmentation, geometric reasoning, scene understanding, and intelligent material-handling systems.
+
+### Edge AI and Scalable ML Infrastructure
+
+Development and integration of computer vision workflows spanning GPU-accelerated inference, edge AI platforms, distributed model training, cloud infrastructure, CI/CD, and reproducible ML pipelines.
 
 ---
 
@@ -140,7 +122,7 @@ Development and integration of computer vision workflows spanning GPU-accelerate
 
 **Lead Inventor | Published U.S. Patent Application | 2026**
 
-[Read the published patent application](https://patents.justia.com/patent/20260365108)
+[![Patent Application](https://img.shields.io/badge/US_Patent_Application-20260365108-blue)](https://patents.justia.com/patent/20260365108)
 
 **Inventors:** Mona Jalal, Joshua G. Linnemann, Maitry Harshel Naik, Victor Matthew Penrod, Anthony Brian Simpson, Maria Sabbagh, Viet Truong Giang Nguyen, Thomas Louis Stemnock.
 
@@ -148,16 +130,48 @@ I am interested in developing novel computer vision and AI methodologies that br
 
 ---
 
+## 📄 Selected Publications
+
+My research publications span computer vision, deep learning, synthetic data, multimodal learning, geometric reasoning, and scalable machine learning.
+
+| Year | Publication | Venue |
+|---|---|---|
+| 2025 | [WiCV at CVPR 2025: The Women in Computer Vision Workshop](https://arxiv.org/abs/2511.08748) | arXiv |
+| 2023 | [ATL-BP: A Student Engagement Dataset and Model for Affect Transfer Learning for Behavior Prediction](https://dblp.org/rec/journals/tbbis/RuizYAJJMMDASAWBB23) | IEEE T-BIOM |
+| 2021 | [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data](https://dblp.org/rec/conf/emnlp/BhatiaAPGJSTHSB21) | EMNLP |
+| 2020 | [Visual Complexity Analysis Using Deep Intermediate-Layer Features](https://dblp.org/rec/journals/cviu/SaraeeJB20) | CVIU |
+| 2019 | [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition With Distractors](https://dblp.org/rec/conf/cvpr/JalalSBB19) | CVPR Workshops |
+| 2017 | [Online Graph Completion: Multivariate Signal Recovery in Computer Vision](https://dblp.org/rec/conf/cvpr/KimJHJS17) | CVPR |
+| 2015 | [Demonstration of Santoku: Optimizing Machine Learning over Normalized Data](https://dblp.org/rec/journals/pvldb/KumarJYNP15) | PVLDB |
+
+### Complete Publication Record
+
+- [Google Scholar](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
+- [DBLP](https://dblp.org/pid/166/8377.html)
+- [ORCID](https://orcid.org/0000-0001-9904-9354)
+- [Personal Publications Page](https://monajalal.github.io/publications.html)
+
+---
+
 ## 🎓 Research Leadership & Academic Service
 
-- **Area Chair / Meta-Reviewer**, IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), since 2024.
-- **University Research Program Committee Member**, Toyota Material Handling North America.
-- **University Research Program Liaison and Industry Research Mentor**, University of Toronto.
-- **Industry Capstone Mentorship**, warehouse computer vision and machine intelligence.
-- Active peer reviewer for computer vision research submitted to leading conferences and journals.
-- Academic–industry research collaboration and research proposal evaluation.
+### Academic–Industry Research Collaboration
 
-I am interested in contributing to the computer vision research community through academic service, mentorship, invited research talks, and workshop organization.
+- **University Research Program (URP) Committee Member**, Toyota Material Handling North America.
+- **University Research Program Liaison and Industry Research Mentor**, University of Toronto.
+- Industry mentorship for doctoral research in streaming dynamic multi-sensor reconstruction for teleoperation.
+- Industry mentorship for undergraduate machine intelligence capstone research in warehouse computer vision.
+- Research proposal evaluation and academic–industry collaboration.
+
+### Conference and Journal Service
+
+- **Area Chair / Meta-Reviewer**, IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), since 2024.
+- Research peer reviewing for leading computer vision conferences and journals.
+- Invited reviewer for CVPR 2024.
+- Reviewer selection for SIGGRAPH 2024.
+- Invited reviewer for the Conference on Language Modeling (COLM) 2024.
+
+I am interested in contributing to the research community through technical peer review, academic mentorship, research talks, interdisciplinary collaboration, and workshop organization.
 
 ---
 
@@ -167,12 +181,16 @@ I am interested in contributing to the computer vision research community throug
 
 **PhD Research Intern**
 
+Research on synthetic datasets for 3D object pose recognition.
+
 - Manager: Dr. David Luebke
 - Mentor: Dr. Josef Spjut
 
-### DawnLight
+### DawnLight Technologies
 
 **PhD Computer Vision Research Intern**
+
+Research on 3D human pose estimation, activity understanding, and human-object interaction reconstruction from images.
 
 Stanford startup spin-off associated with Jia Li and Fei-Fei Li.
 
@@ -182,12 +200,16 @@ Stanford startup spin-off associated with Jia Li and Fei-Fei Li.
 
 **Machine Learning Engineering Intern**
 
+Machine learning research and engineering for content understanding and hateful conduct detection.
+
 - Manager: Dr. Rani Nelken
 - Mentors: Dr. Kristen Sunter and Dr. Eting Yuan
 
 ### University of California, Berkeley
 
 **R&D Engineer I — Augmented Cognition Lab**
+
+Research and development involving augmented reality, gesture recognition, RGB-D perception, and the OpenARK framework.
 
 - Manager: Dr. Allen Yang
 - Mentor: Dr. Joseph Menke
@@ -196,13 +218,30 @@ Stanford startup spin-off associated with Jia Li and Fei-Fei Li.
 
 **Research Assistant — Internet of Things Lab**
 
-My research experience in the Internet of Things inspired my continued interest in smart home technologies, automation, and connected intelligent systems.
+Research involving smart homes, connected devices, open-source technologies, and automation.
+
+This experience inspired my continued interest in smart home technologies and intelligent connected systems.
 
 ---
 
-## 📚 Academic Research Background
+## 🎓 Education
 
-From 2017 to 2022, I was a PhD candidate in Computer Vision at Boston University under the supervision of Professors Margrit Betke and Vijaya Kolachalama.
+| University | Degree / Specialization |
+|---|---|
+| **Boston University** | M.S. in Computer Science — Computer Vision |
+| **University of Wisconsin–Madison** | M.S. in Computer Sciences |
+| **University of Wisconsin–Madison** | M.S. in Electrical Engineering |
+| **Sharif University of Technology** | M.S. in Computer Engineering — Computer Architecture |
+| **Shahid Beheshti University** | B.S. in Computer Engineering — Computer Hardware |
+
+### Doctoral Research Experience
+
+**PhD Candidate in Computer Vision, Boston University (2017–2022)**
+
+Research advisors:
+
+- Professor Margrit Betke
+- Professor Vijaya Kolachalama
 
 My doctoral research experience encompassed:
 
@@ -214,25 +253,9 @@ My doctoral research experience encompassed:
 - Human mesh recovery
 - Whole-slide image (WSI)-based lung cancer recognition using deep learning
 
-My multidisciplinary research background continues to inform my work across computer vision, deep learning, graphics, robotics, and industrial AI.
+My multidisciplinary academic background spans computer science, electrical engineering, computer architecture, computer hardware, and computer vision.
 
 ---
-
-## 🎓 Education
-
-- **Boston University** — M.S. in Computer Science, Computer Vision
-- **University of Wisconsin–Madison** — M.S. in Computer Sciences
-- **University of Wisconsin–Madison** — M.S. in Electrical Engineering 
-- **Sharif University of Technology** — M.S. in Computer Engineering, specialization of Computer Architecture
-- **National University of Iran** — B.S. in Computer Engineering, specialization of Computer Hardware
-
-### Doctoral Research Experience
-
-PhD Candidate in Computer Science, specializing in Computer Vision
-(2017–2022), Boston University.
-
-Research advisors: Professors Margrit Betke and Vijaya Kolachalama.
-
 
 ## 🛠️ Technical Expertise
 
@@ -243,14 +266,18 @@ Research advisors: Professors Margrit Betke and Vijaya Kolachalama.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 ### 3D Computer Vision & Simulation
 
 ![3DGS](https://img.shields.io/badge/3D-Gaussian%20Splatting-blueviolet)
+![4DGS](https://img.shields.io/badge/4D-Gaussian%20Splatting-purple)
 ![SLAM](https://img.shields.io/badge/SLAM-Computer%20Vision-blue)
+![Open3D](https://img.shields.io/badge/Open3D-3D%20Vision-orange)
 ![NVIDIA Isaac Sim](https://img.shields.io/badge/NVIDIA-Isaac%20Sim-76B900?style=flat&logo=nvidia&logoColor=white)
 ![Omniverse](https://img.shields.io/badge/NVIDIA-Omniverse-76B900?style=flat&logo=nvidia&logoColor=white)
 ![RGB-D](https://img.shields.io/badge/Perception-RGB--D-orange)
+![RealSense](https://img.shields.io/badge/Intel-RealSense-0071C5)
 
 ### Edge AI & GPU Computing
 
@@ -259,16 +286,48 @@ Research advisors: Professors Margrit Betke and Vijaya Kolachalama.
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
 
-### Cloud, MLOps & Software Engineering
+### Cloud, MLOps & Platform Engineering
 
 ![Azure ML](https://img.shields.io/badge/Azure-Machine%20Learning-0078D4)
 ![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-0078D7)
+![Azure Pipelines](https://img.shields.io/badge/Azure-Pipelines-0078D7)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/Engineering-CI%2FCD-success)
 ![Distributed Training](https://img.shields.io/badge/PyTorch-Distributed%20Training-EE4C2C)
+![YAML](https://img.shields.io/badge/YAML-Pipelines-CB171E)
+
+### Foundation Models & Emerging AI
+
+![Vision Language Models](https://img.shields.io/badge/AI-Vision%20Language%20Models-blueviolet)
+![Generative AI](https://img.shields.io/badge/AI-Generative%20AI-purple)
+![Foundation Models](https://img.shields.io/badge/AI-Foundation%20Models-blue)
+![Agentic AI](https://img.shields.io/badge/AI-Agentic%20Systems-teal)
+
+---
+
+## 🌐 Open Source & Technical Community
+
+I am an open-source enthusiast and contributor with a strong interest in making technical knowledge, research implementations, and educational resources accessible to the broader engineering and research community.
+
+### Selected Research Resources
+
+- [My GitHub Repositories](https://github.com/monajalal?tab=repositories)
+- [SAVOIAS Visual Complexity Dataset](https://github.com/esaraee/Savoias-Dataset)
+- [OpenFraming](https://github.com/davidatbu/openFraming)
+
+### Stack Overflow
+
+[![Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/2414957?style=for-the-badge&logo=stackoverflow&logoColor=white&label=Reputation)](https://stackoverflow.com/users/2414957/mona-jalal)
+
+My Stack Overflow contributions have accumulated approximately **39,000 reputation points**, with an estimated **9.1 million people reached**, according to my publicly reported profile statistics in 2026.
+
+I enjoy contributing to technical knowledge sharing, troubleshooting, reproducible solutions, and community-driven learning.
+
+[View my Stack Overflow profile](https://stackoverflow.com/users/2414957/mona-jalal)
 
 ---
 
@@ -286,29 +345,34 @@ Research advisors: Professors Margrit Betke and Vijaya Kolachalama.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=monajalal&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
+<sub>Public GitHub activity represents only a portion of my research and engineering contributions. Much of my professional work takes place in private enterprise repositories and Azure DevOps environments.</sub>
+
 ---
 
 ## 🤝 Research Collaboration
 
-I am interested in academic and industrial research collaborations in:
+I welcome academic and industrial research collaborations in:
 
 - 3D and 4D Gaussian Splatting
 - Static and dynamic scene reconstruction
-- SLAM and visual odometry
+- SLAM, Structure from Motion, and visual odometry
 - 6D object pose estimation
 - Multi-view and multi-sensor perception
 - Robotics perception and spatial intelligence
 - Synthetic data and sim-to-real domain adaptation
 - Vision foundation models and vision-language models
 - Industrial digital twins and teleoperation
+- Computer vision dataset development and benchmarking
+- Reproducible and scalable AI research infrastructure
 
-I am also interested in:
+I am also interested in opportunities involving:
 
 - Invited research talks and technical seminars
-- Computer vision workshop organization
+- Computer vision and deep learning workshop organization
 - Academic–industry research partnerships
-- Research mentorship
+- Graduate and undergraduate research mentorship
 - Open-source computer vision initiatives
+- Interdisciplinary research and innovation
 
 ---
 
@@ -318,10 +382,11 @@ Outside of research and engineering, I enjoy:
 
 - 🚴 Endurance road cycling
 - 🚣 Indoor rowing
-- 🚶 Walking
+- 🚶 Long-distance walking
 - 🍳 Cooking
 - 🏠 Smart home technologies
 - ⚙️ Automation and connected intelligent systems
+- 💻 Exploring emerging software and hardware technologies
 
 Since 2015, following my research experience at the Internet of Things Lab at the University of Wisconsin–Madison, I have been an enthusiastic adopter of smart home technologies.
 
@@ -331,50 +396,16 @@ I enjoy automating things in my house, on my bike, and on my computers.
 
 ## 📫 Get in Touch
 
-I welcome conversations about computer vision research, industrial AI, academic collaborations, research talks, and open-source innovation.
+I welcome conversations about computer vision research, industrial AI, academic collaborations, research talks, mentorship, and open-source innovation.
 
 - **Email:** [jalal@bu.edu](mailto:jalal@bu.edu)
+- **Google Scholar:** [Research Publications](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
+- **ORCID:** [0000-0001-9904-9354](https://orcid.org/0000-0001-9904-9354)
+- **DBLP:** [Publication Record](https://dblp.org/pid/166/8377.html)
 - **GitHub:** [@monajalal](https://github.com/monajalal)
-
-## 📄 Selected Publications
-
-My research publications span computer vision, deep learning,
-synthetic data, geometric reasoning, multimodal learning,
-and computational visual analysis.
-
-| Year | Publication | Venue |
-|------|-------------|-------|
-| 2025 | [WiCV at CVPR 2025: The Women in Computer Vision Workshop](https://arxiv.org/abs/2511.08748) | arXiv |
-| 2021 | [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data](https://dblp.org/rec/conf/emnlp/BhatiaAPGJSTHSB21) | EMNLP |
-| 2020 | [Visual Complexity Analysis Using Deep Intermediate-Layer Features](https://dblp.org/rec/journals/cviu/SaraeeJB20) | CVIU |
-| 2019 | [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition with Distractors](https://arxiv.org/abs/2008.05955) | CVPR Workshops |
-| 2017 | [Online Graph Completion: Multivariate Signal Recovery in Computer Vision](https://dblp.org/rec/conf/cvpr/KimJHJS17) | CVPR |
-
-For my complete publication record:
-
-- [Google Scholar](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
-- [DBLP](https://dblp.org/pid/166/8377.html)
-- [ORCID](https://orcid.org/0000-0001-9904-9354)
-- [Personal Publications Page](https://monajalal.github.io/publications.html)
-
-## 💬 Technical Community Contributions
-
-I actively contribute to the technical community through open-source
-software, knowledge sharing, technical discussions, and mentorship.
-
-[![Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/2414957?style=flat&logo=stackoverflow&logoColor=white&label=Stack%20Overflow%20Reputation)](https://stackoverflow.com/users/2414957/mona-jalal)
-
-
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=tTXTO0oAAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9904-9354)
-[![DBLP](https://img.shields.io/badge/DBLP-004F9F?style=flat&logo=dblp&logoColor=white)](https://dblp.org/pid/166/8377.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mona-jalal/)
-[![Website](https://img.shields.io/badge/Personal_Website-8A2BE2?style=flat&logo=googlechrome&logoColor=white)](https://monajalal.github.io/)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/2414957/mona-jalal)
-[![alphaXiv](https://img.shields.io/badge/alphaXiv-Research-black?style=flat)](https://www.alphaxiv.org/@mona-jalal)
-
-
-
+- **LinkedIn:** [Mona Jalal](https://www.linkedin.com/in/mona-jalal/)
+- **Website:** [monajalal.github.io](https://monajalal.github.io/)
+- **Stack Overflow:** [Mona Jalal](https://stackoverflow.com/users/2414957/mona-jalal)
 
 ---
 
