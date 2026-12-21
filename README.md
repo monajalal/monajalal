@@ -238,7 +238,7 @@ This experience inspired my continued interest in smart home technologies and in
 | **University of Wisconsin–Madison** | M.S. in Computer Sciences |
 | **University of Wisconsin–Madison** | M.S. in Electrical Engineering |
 | **Sharif University of Technology** | M.S. in Computer Engineering — Computer Architecture |
-| **Shahid Beheshti University** | B.S. in Computer Engineering — Computer Hardware |
+| **National University of Iran** | B.S. in Computer Engineering — Computer Hardware |
 
 ### Doctoral Research Experience
 
