@@ -46,6 +46,8 @@ Previously at TMHNA, I focused on 3D computer vision using deep learning and syn
 
 - **10/12/2026:** I was selected by Dr. Stephen Lipka as a University Research Program (URP) committee member for Toyota Material Handling North America. My responsibilities include inviting research professors to submit concept papers and research proposals, reviewing submissions, and meeting with professors to address their questions.
 
+- **Fall 2026** Serving as an industry research mentor for the University of Toronto's MIE429 Machine Intelligence Capstone Program, guiding research on scalable computer vision datasets, foundation-model-assisted annotation, and multi-label visual recognition for industrial environments. Mentees: Doga Baskan, YuHui (Michelle) Li, India Tory.
+
 - **8/18/2026** — Selected by Prof. Yannis Paschalidis, Director of the Hariri Institute for Computing at Boston University, to lead the **Data Science Mentoring Circle**, an interdisciplinary initiative connecting graduate students with accomplished data science professionals through mentorship, career development, and academic–industry engagement.
 
 - **01/21/2026:** I was selected by Dr. Joe Weiss and Brian Simpson as the University Research Program (URP) liaison for **Streaming Dynamic Multi-Sensor Reconstruction for Teleoperation**, serving as an industry mentor to PhD student Umangi Jain, working with Principal Investigator Professor Igor Gilitschenski at the University of Toronto.
