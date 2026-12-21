@@ -50,6 +50,8 @@ Previously at TMHNA, I focused on 3D computer vision using deep learning and syn
 
 - **8/18/2026** — Selected by Prof. Yannis Paschalidis, Director of the Hariri Institute for Computing at Boston University, to lead the **Data Science Mentoring Circle**, an interdisciplinary initiative connecting graduate students with accomplished data science professionals through mentorship, career development, and academic–industry engagement.
 
+-  **04/26/2026:** Selected as one of 14 members of the **Global Synthetic Data Working Group** led by Melissa Schmitz at Toyota Industries Corporation (TICO), Japan. Contributing to the **Domain Adaptation** subgroup, focusing on image translation and diffusion models to bridge the simulation-to-reality (Sim2Real) gap for robotic bin picking and pallet perception (subgroup led by Amey Kulkarni from Toyota Automated Logistics (TAL)).
+
 - **01/21/2026:** I was selected by Dr. Joe Weiss and Brian Simpson as the University Research Program (URP) liaison for **Streaming Dynamic Multi-Sensor Reconstruction for Teleoperation**, serving as an industry mentor to PhD student Umangi Jain, working with Principal Investigator Professor Igor Gilitschenski at the University of Toronto.
 
 - **Since 2024:** I have served as an Area Chair (meta-reviewer) for the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), evaluating peer reviews, participating in discussions with fellow Area Chairs, and contributing to paper decisions.
